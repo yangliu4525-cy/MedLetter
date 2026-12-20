@@ -6,15 +6,6 @@
 MedLetter 是一套可直接用于微信公众号的 HTML 排版模板，全部采用 inline CSS，复制后粘贴到 135 编辑器或公众号后台即可使用。
 适配肿瘤科普、慢性病宣教、患者叙事、专家答疑、辟谣科普等公益医疗内容。
 
-## 📁 仓库结构
-```
-xyb-wechat-article-generator-main/
-├── assets/templates/   # 全部公众号 HTML 模板
-├── examples/           # 效果示例
-├── skill.md            # Kiro Skill 定义文件
-└── wechat-article-generator.md
-
-```
 
 ## 🎨 模板风格
 - 临床正式蓝
