@@ -14,11 +14,7 @@ tags:
   - html模板
 author: yangliu4525-cy
 ---
----
-name: "小胰宝公众号文章生成器"
-description: "基于指定模板和素材内容，自动生成符合微信公众号排版规范的 inline style HTML 文章"
-inclusion: manual
----
+
 
 # 小胰宝公众号文章生成器
 
