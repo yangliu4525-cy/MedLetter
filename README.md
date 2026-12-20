@@ -13,6 +13,7 @@ xyb-wechat-article-generator-main/
 ├── examples/           # 效果示例
 ├── skill.md            # Kiro Skill 定义文件
 └── wechat-article-generator.md
+
 ```
 
 ## 🎨 模板风格
