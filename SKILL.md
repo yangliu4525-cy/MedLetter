@@ -1,4 +1,20 @@
 ---
+name: med-letter
+description: 医疗科普公众号HTML排版模板库，专为肿瘤、慢性病病友科普生成微信公众号inline‑css推文，内置二十余套医疗主题模板，源自小胰宝公益项目。
+version: 1.0.0
+triggers:
+  - "公众号医疗排版"
+  - "生成医疗科普推文"
+  - "小胰宝模板"
+license: MIT
+tags:
+  - 医疗科普
+  - 公众号排版
+  - 公益
+  - html模板
+author: yangliu4525-cy
+---
+---
 name: "小胰宝公众号文章生成器"
 description: "基于指定模板和素材内容，自动生成符合微信公众号排版规范的 inline style HTML 文章"
 inclusion: manual
